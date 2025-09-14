@@ -3,6 +3,12 @@
 The **YOLOv9-Face** repository provides pre-trained models designed specifically for face detection. The models have
 been pre-trained by Lindevs from scratch.
 
+## Similar Projects
+
+Other pre-trained models by Lindevs that you might find interesting:
+
+* [YOLOv8-Face](https://github.com/lindevs/yolov8-face)
+
 ## Release Notes
 
 * **[2024-11-01]** YOLOv9t-Face, YOLOv9s-Face, YOLOv9m-Face, YOLOv9c-Face and YOLOv9e-Face models has been added.
